@@ -9,10 +9,14 @@ You can dynamically change the width and height of the square and redraw it mult
 - Interactive console menu
 - Simple and intuitive interface
 
-## How to use
+## How to Use
 1. Build the program:
 ```bash
 cargo build --release
-2. run the program:
+```
+2. Or just run program:
 ```bash
 cargo run
+```
+
+
